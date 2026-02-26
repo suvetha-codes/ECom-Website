@@ -1,0 +1,214 @@
+/* General Body Styling */
+* {
+    font-family: 'Roboto', sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    outline: none;
+    border: none;
+    text-decoration: none;
+    text-transform: capitalize;
+    transition: .2s linear;
+}
+
+html {
+    font-size: 100%; /* Default font size for better scaling */
+    overflow-x: hidden;
+    scroll-padding-top: 9rem;
+    scroll-behavior: smooth;
+}
+
+/* Header Styling */
+header {
+    background: linear-gradient(135deg, #1a1a1a, #333); /* Gradient background for depth */
+    color: white;
+    padding: 15px 0;
+    text-align: center;
+    position: relative;
+    z-index: 1; /* Ensure header is above other content */
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2em; /* Larger font size for the header */
+}
+
+nav {
+    margin-top: 10px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1.1em; /* Slightly larger font size for better readability */
+    margin: 0 15px;
+}
+
+nav a:hover {
+    text-decoration: underline;
+    color: #ffdd57; /* A soft yellow for hover effect */
+}
+
+/* Main Content Styling */
+main {
+    padding: 30px;
+    text-align: center;
+    background: url('../images/cafe1.jpg') no-repeat center center; /* Background image for the main content */
+    background-size: cover; /* Cover the entire background area */
+    background-position: center; /* Center the background image */
+    color: #444; /* A slightly lighter color for the text */
+    border-radius: 10px;
+    margin: 20px auto;
+    position: relative;
+    z-index: 0; /* Ensure main content is below header */
+}
+
+/* Menu Section Styling */
+.menu {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    flex-direction: column; /* Stack vertically for smaller screens */
+    gap: 20px; /* Space between menu container and other content */
+}
+
+.menu-container {
+    display: flex;
+    justify-content: space-between; /* Space out menu items and coffee options */
+    gap: 20px; /* Space between menu items and coffee types */
+    flex-wrap: wrap; /* Wrap items on smaller screens */
+    max-width: 1200px; /* Adjust max-width for better alignment */
+    margin: 0 auto; /* Center align the container */
+}
+
+.menu-items, .coffee-options {
+    flex: 1; /* Allow both sections to take equal space */
+    min-width: 300px; /* Minimum width for responsiveness */
+}
+
+.menu-items, .coffee-options {
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    padding: 15px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Subtle shadow for depth */
+}
+
+.menu-items h3, .coffee-options h3 {
+    font-size: 1.5em; /* Larger font size for section headers */
+    margin-bottom: 15px; /* Space below section headers */
+}
+
+.menu-item, .coffee-option {
+    margin-bottom: 15px; /* Space between items */
+}
+
+input[type="number"] {
+    width: 60px; /* Adjust width for number input */
+    padding: 5px; /* Add padding for better user experience */
+    border: 1px solid #ddd; /* Border for input fields */
+    border-radius: 5px; /* Rounded corners for input fields */
+}
+
+/* Footer Styling */
+footer {
+    background: #1a1a1a;
+    color: white;
+    text-align: center;
+    padding: 15px 20px; /* Adjust padding for better spacing */
+    margin-top: 20px; /* Add margin-top to separate from content above */
+    position: relative;
+    bottom: 0; /* Position at the bottom of the page */
+    width: 100%; /* Ensure footer spans the full width of the page */
+}
+
+/* Image Styling */
+img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px; /* Rounded corners for images */
+}
+
+/* Button Styling */
+button {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    cursor: pointer;
+    font-size: 1em;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+}
+
+/* Button Styling */
+button:hover {
+    background-color: #0056b3;
+}
+
+/* Form Styling */
+form {
+    max-width: 1000px;
+    align-items: center;
+    margin: auto;
+    padding: 20px;
+    background: #fff; /* White background for the form */
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Subtle shadow for depth */
+}
+
+form label {
+    display: block;
+    margin-bottom: 15px;
+    font-size: 1.1em; /* Larger font size for labels */
+    color: #555; /* Slightly darker gray for labels */
+}
+
+input[type="number"], select, textarea {
+    width: 100%;
+    padding: 10px;
+    box-sizing: border-box;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 1em;
+    margin-bottom: 15px;
+}
+
+textarea {
+    height: 120px; /* Fixed height for textarea */
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    nav {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    nav a {
+        margin: 10px 0;
+    }
+
+    main {
+        padding: 20px; /* Adjust padding for smaller screens */
+        margin: 10px; /* Adjust margin for smaller screens */
+        background-attachment: scroll; /* Allow background image to scroll on smaller screens */
+    }
+
+    footer {
+        padding: 15px; /* Adjust padding for smaller screens */
+    }
+
+    .menu {
+        flex-direction: column; /* Stack items vertically on smaller screens */
+        align-items: center;
+    }
+
+    .menu-container {
+        flex-direction: column; /* Stack items vertically on smaller screens */
+    }
+}
+
+   

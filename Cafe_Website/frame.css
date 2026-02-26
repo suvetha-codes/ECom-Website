@@ -1,0 +1,41 @@
+.container {
+    display: grid;
+    justify-content: center;
+    text-align: center;
+    grid-template-areas:
+      "header header header"
+      "nav main main"
+      "footer footer footer";
+    grid-template-rows: auto 1fr auto;
+    grid-template-columns: 1fr 2fr;
+    min-height: 100vh;
+  }
+  
+  header {
+    grid-area: header;
+    background-color: #333;
+    font-style: italic;
+    color: white;
+    padding: 20px;
+  }
+  
+  nav {
+    grid-area: nav;
+    background-color: #555;
+    color: white;
+    padding: 20px;
+  }
+  
+  main {
+    grid-area: main;
+    padding: 20px;
+  }
+  
+  footer {
+    grid-area: footer;
+    background-color: #333;
+    color: white;
+    padding: 20px;
+  }
+  
+

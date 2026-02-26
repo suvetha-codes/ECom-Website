@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cafe Shop - Menu</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Our Menu</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="menu.html">Menu</a>
+            <a href="cart.html">Cart</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+    <main>
+        <section class="menu">
+            <form id="menu-form">
+                <div class="menu-container">
+                    <div class="menu-items">
+                        <h3>Menu Items</h3>
+                        <div class="menu-item">
+                            <label>Pan Cakes:
+                                <input type="number" name="menu-quantity-pancakes" min="0" value="0" />
+                            </label>
+                        </div>
+                        <div class="menu-item">
+                            <label>Pastries:
+                                <input type="number" name="menu-quantity-pastries" min="0" value="0" />
+                            </label>
+                        </div>
+                        <div class="menu-item">
+                            <label>Sandwiches:
+                                <input type="number" name="menu-quantity-sandwiches" min="0" value="0" />
+                            </label>
+                        </div>
+                        <div class="menu-item">
+                            <label>Burger:
+                                <input type="number" name="menu-quantity-burger" min="0" value="0" />
+                            </label>
+                        </div>
+                        <div class="menu-item">
+                            <label>Salads:
+                                <input type="number" name="menu-quantity-salads" min="0" value="0" />
+                            </label>
+                        </div>
+                        <div class="menu-item">
+                            <label>Desserts:
+                                <input type="number" name="menu-quantity-desserts" min="0" value="0" />
+                            </label>
+                        </div>
+                    </div>
+                    <div class="coffee-options">
+                        <h3>Coffee Types</h3>
+                        <div class="coffee-option">
+                            <label>Espresso:
+                                <input type="number" name="coffee-quantity-espresso" min="0" value="0" />
+                            </label>
+                        </div>
+                        <div class="coffee-option">
+                            <label>Latte:
+                                <input type="number" name="coffee-quantity-latte" min="0" value="0" />
+                            </label>
+                        </div>
+                        <div class="coffee-option">
+                            <label>Cappuccino:
+                                <input type="number" name="coffee-quantity-cappuccino" min="0" value="0" />
+                            </label>
+                        </div>
+                        <div class="coffee-option">
+                            <label>Chocolate:
+                                <input type="number" name="coffee-quantity-chocolate" min="0" value="0" />
+                            </label>
+                        </div>
+                        <div class="coffee-option">
+                            <label>Caramel:
+                                <input type="number" name="coffee-quantity-caramel" min="0" value="0" />
+                            </label>
+                        </div>
+                        <div class="coffee-option">
+                            <label>Mocha:
+                                <input type="number" name="coffee-quantity-mocha" min="0" value="0" />
+                            </label>
+                        </div>
+                    </div>
+                </div>
+                <button type="button" onclick="addToCart()">Add to Cart</button>
+            </form>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2024 Cafe Hut. All rights reserved.</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

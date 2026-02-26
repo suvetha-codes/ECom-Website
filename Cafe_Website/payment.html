@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cafe - Payment</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <img src="images/logo.png" alt="Cafe Logo" class="logo">
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="menu.html">Menu</a>
+            <a href="cart.html">Cart</a>
+            <a href="payment.html">Payment</a>
+            <a href="purchase.html">Purchase</a>
+        </nav>
+    </header>
+    <main>
+        <h1>Payment</h1>
+        <form id="payment-form">
+            <label for="card-number">Card Number:</label>
+            <input type="text" id="card-number" name="card-number" required>
+            <label for="expiration">Expiration Date:</label>
+            <input type="text" id="expiration" name="expiration" required>
+            <label for="cvv">CVV:</label>
+            <input type="text" id="cvv" name="cvv" required>
+            <button type="submit">Pay Now</button>
+        </form>
+    </main>
+    <footer>
+        <p>&copy; 2024 Cafe. All rights reserved.</p>
+    </footer>
+</body>
+</html>

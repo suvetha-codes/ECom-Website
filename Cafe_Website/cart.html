@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cafe Shop - Cart</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Your Cart</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="menu.html">Menu</a>
+            <a href="cart.html">Cart</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+    <main>
+        <section class="cart">
+            <img src="images/menu-img1.jpg" alt="Cafe Interior"><br><br>
+            <h2>Items in Your Cart</h2><br>
+            <ul id="cart-items">
+                <!-- Cart items will be dynamically inserted here -->
+            </ul><br>
+            <button onclick="checkout()">Checkout</button>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2024 Cafe Hut. All rights reserved.</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
